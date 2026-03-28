@@ -2,7 +2,7 @@ Flask
 pandas
 numpy
 scikit-learn
-tensorflow
+tensorflow==2.15.0
 joblib
 scapy
 Werkzeug
